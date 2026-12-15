@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SnapConnect | Aprita Ojha</title>
+<style>
+:root{--yellow:#ffdf32;--ink:#202124;--muted:#6b7280;--panel:#fff;--bg:#f5f6f8}
+*{box-sizing:border-box}body{margin:0;font-family:Arial, sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--yellow);padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-size:25px;font-weight:900;letter-spacing:-1px}.owner{font-weight:700}
+main{max-width:1050px;margin:28px auto;padding:0 18px}
+.hero{background:linear-gradient(120deg,#fff3a6,#fff);border-radius:24px;padding:34px 28px;display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:center}
+h1{font-size:clamp(30px,5vw,48px);margin:0 0 12px}.hero p{color:#555;line-height:1.6}
+.cta{border:0;background:#202124;color:white;border-radius:999px;padding:13px 22px;font-weight:700;cursor:pointer}
+.snap-art{height:170px;border-radius:24px;background:var(--yellow);display:grid;place-items:center;font-size:75px}
+.section-title{margin:28px 0 14px}.friends{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.friend{background:white;border-radius:18px;padding:18px;text-align:center;box-shadow:0 4px 16px #0000000a}
+.avatar{width:62px;height:62px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;margin:0 auto 10px;font-size:28px}
+.friend strong{display:block}.friend small{color:var(--muted)}
+.story{background:white;border-radius:18px;padding:20px;margin-top:18px}
+.story input{width:100%;padding:13px;border:1px solid #ddd;border-radius:12px;margin:8px 0}
+footer{text-align:center;color:#777;padding:28px;font-size:13px}
+#notice{margin-top:10px;color:#276749;font-weight:700;min-height:20px}
+@media(max-width:650px){.hero{grid-template-columns:1fr}.friends{grid-template-columns:1fr}.snap-art{height:120px}}
+</style></head>
+<body>
+<header><div class="logo">👻 SnapConnect</div><div class="owner">Created by Aprita Ojha</div></header>
+<main>
+<section class="hero">
+<div><h1>Capture moments.<br>Stay connected.</h1>
+<p>Welcome to SnapConnect — a fun Snapchat-inspired student project made by <b>Aprita Ojha</b>. Connect with friends and share happy moments.</p>
+<button class="cta" onclick="document.getElementById('message').focus()">Say hello</button></div>
+<div class="snap-art">👻</div>
+</section>
+<h2 class="section-title">My Friends</h2>
+<section class="friends">
+<div class="friend"><div class="avatar">A</div><strong>Aprita Ojha</strong><small>Website creator</small></div>
+<div class="friend"><div class="avatar">A</div><strong>Amandeepa</strong><small>Friend</small></div>
+<div class="friend"><div class="avatar">✨</div><strong>Friends</strong><small>Good vibes only</small></div>
+</section>
+<section class="story"><h2>Send a friendly message</h2><p style="color:#666">Demo interaction — messages are not sent to a real account.</p>
+<input id="message" placeholder="Write a friendly message...">
+<button class="cta" onclick="sendMessage()">Post message</button><div id="notice"></div>
+</section>
+</main><footer>© 2026 SnapConnect • Student frontend project by Aprita Ojha</footer>
+<script>
+function sendMessage(){const m=document.getElementById('message').value.trim();document.getElementById('notice').textContent=m?'Your demo message: “'+m+'”':'Please type a message first.';}
+</script></body></html>
